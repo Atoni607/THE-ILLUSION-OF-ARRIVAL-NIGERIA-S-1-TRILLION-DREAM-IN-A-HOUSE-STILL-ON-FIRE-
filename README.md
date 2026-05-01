@@ -1,0 +1,2 @@
+# THE-ILLUSION-OF-ARRIVAL-NIGERIA-S-1-TRILLION-DREAM-IN-A-HOUSE-STILL-ON-FIRE-
+The ambition of a $1 trillion economy under Bola Ahmed Tinubu is not inherently flawed. In fact, nations must dream big. But dreams without structural alignment become dangerous illusions. What we're reacting to is the widening gap between headline ambition and ground reality—and that gap is where policy credibility either lives or dies.
